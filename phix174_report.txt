@@ -1,0 +1,18 @@
+File: phix174.fasta
+
+>NC_001422.1 Escherichia phage phiX174, complete genome
+  Type: nucleotide
+  Length: 5386
+  GC content: 44.76%
+  Composition:
+    A:       1291  ( 23.97%)
+    C:       1157  ( 21.48%)
+    G:       1254  ( 23.28%)
+    T:       1684  ( 31.27%)
+
+Summary
+  Sequences: 1
+  Total length: 5386
+  Shortest / longest: 5386 / 5386
+  Mean length: 5386.0
+  Overall GC content (nucleotide records): 44.76%
